@@ -1,0 +1,28 @@
+/**********************************************************///
+/*      While using the ToDo list please write down Weither something is 
+/*      done or a work in progress(WIP), If you are to write a new ToDo 
+/*      please use the same Done/WIP Format that is shown below
+/*
+/*    { //**    Done?:          ************    WIP?:          *********** }
+/*    { //**************************************************************** }
+/*
+/**********************************************************///
+
+1.  Make Subsystem and command folders for each Subsystem
+//**    Done?:          ************    WIP?:          ***********
+//****************************************************************
+2.  Find out measurements for each Subsystem - make constraints
+//**    Done?:          ************    WIP?:          ***********
+//****************************************************************
+3.  Start with motor ID's
+//**    Done?:          ************    WIP?:          ***********
+//****************************************************************
+4.  Work mainly on Swerves until working
+//**    Done?:          ************    WIP?:          ***********
+//****************************************************************
+5.  Get an understanding of what each part does - DON'T JUST GUESS!!!   <|
+//**    Done?:          ************    WIP?:          ***********       |
+//****************************************************************       |
+6.  Create Subsystem code - Need to know funstion of the system         <|    
+//**    Done?:          ************    WIP?:          ***********
+//****************************************************************
